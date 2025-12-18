@@ -7,6 +7,20 @@
       <a href="https://cli.vuejs.org" target="_blank" rel="noopener">vue-cli documentation</a>.
     </p>
     <h3>Installed CLI Plugins</h3>
+    <h3>Puntaje: Intentos:</h3> 
+
+    <thead> POKEMON</thead>
+    <tr>POKEMON 1</tr>
+    <tr> Pokemon 2</tr>
+    <tr> Pokemon 3</tr>
+    <button>jugar</button>
+
+
+
+
+
+
+
     <ul>
       <li><a href="https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-babel" target="_blank" rel="noopener">babel</a></li>
       <li><a href="https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-unit-jest" target="_blank" rel="noopener">unit-jest</a></li>
@@ -30,6 +44,7 @@
   </div>
 </template>
 
+
 <script>
 export default {
   name: 'HelloWorld',
@@ -52,7 +67,7 @@ li {
   display: inline-block;
   margin: 0 10px;
 }
-a {
+a,button {
   color: #42b983;
 }
 </style>
